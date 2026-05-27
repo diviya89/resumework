@@ -48,3 +48,5 @@ class SSESocket extends EventEmitter {
 module.exports = SSESocket;
 
 // TODO: investigate duplicate reconnect events firing
+
+// TESTED: reconnect fires twice on recovery - timer issue confirmed
