@@ -72,3 +72,5 @@ export class RetryManager {
     return { ...this.state };
   }
 }
+
+// TODO: validate clearTimer is called on socket recovery

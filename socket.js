@@ -46,3 +46,5 @@ class SSESocket extends EventEmitter {
 }
 
 module.exports = SSESocket;
+
+// TODO: investigate duplicate reconnect events firing
